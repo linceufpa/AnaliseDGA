@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - "DataSet/Dataset.qmd"
+    - "ResultadosMestrado/*.ipynb"
+    - "Apresentacao/apresentacao.qmd"
+  resources:
+    - "DataSet/DataSetDGA.xlsx"
+    - "Publicacoes/*.pdf"
+
+# Os notebooks mostram os resultados já obtidos na época, sem reexecução
+execute:
+  enabled: false
+
+website:
+  title: "Análise DGA"
+  site-url: https://linceufpa.github.io/AnaliseDGA/
+  repo-url: https://github.com/linceufpa/AnaliseDGA
+  navbar:
+    background: "#FFFFFF"   # navbar branca (camada "Site" do TemaRTx.scss)
+    foreground: "#0F1B33"
+    title: "Análise DGA"
+    left:
+      - text: "LINCE"
+        href: https://linceufpa.github.io/
+      - text: "Pesquisadores"
+        href: https://linceufpa.github.io/Pesquisadores/
+    right:
+      - icon: github
+        href: https://github.com/linceufpa/AnaliseDGA
+        aria-label: Repositório no GitHub
+  page-footer:
+    border: false
+    center: "©2026 [LINCE](https://linceufpa.github.io/) · UFPA-CAMTUC-FEE"
+
+format:
+  html:
+    theme: [cosmo, TemaRTx.scss]
+    lang: pt-BR
+    toc: true
